@@ -8,7 +8,6 @@ extern "C" void quiet_willow();
 int main() {
     relative_order_sort();
     validate_ean8_barcode();
-    alternate_sum();
     detect_life_still_life();
     cobalt_delta();
     serene_marble();
