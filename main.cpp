@@ -6,7 +6,6 @@ extern "C" void serene_marble();
 extern "C" void quiet_willow();
 
 int main() {
-    relative_order_sort();
     validate_ean8_barcode();
     detect_life_still_life();
     cobalt_delta();
